@@ -6,11 +6,11 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.Mth;
 
+/** Tracks hunger, feeding, starvation and hunger-based healing for a dragon. */
 public final class DragonHungerComponent {
     public static final int HUNGER_MAX = 100;
 
     private final DragonEntity dragon;
-
     private int hunger = HUNGER_MAX;
     private int hungerDecayTicks = 0;
     private int hungerHealingTicks = 0;

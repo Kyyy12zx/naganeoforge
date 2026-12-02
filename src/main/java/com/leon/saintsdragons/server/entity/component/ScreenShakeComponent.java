@@ -1,12 +1,12 @@
 package com.leon.saintsdragons.server.entity.component;
 
+import com.leon.saintsdragons.common.config.SaintsDragonsConfig;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.world.entity.Entity;
 
+/** Maintains synchronized screen-shake intensity and its decay on an entity. */
 public class ScreenShakeComponent {
-    /** Platform/config hook; overridden by the owning platform when available. */
-    protected boolean isScreenShakeEnabled() { return true; }
     private final Entity entity;
     private final EntityDataAccessor<Float> syncedAmountAccessor;
     private final float decayPerTick;
@@ -30,7 +30,7 @@ public class ScreenShakeComponent {
             return;
         }
 
-        if (!isScreenShakeEnabled()) {
+        if (!SaintsDragonsConfig.SCREEN_SHAKE_ENABLED.get()) {
             clear();
             return;
         }

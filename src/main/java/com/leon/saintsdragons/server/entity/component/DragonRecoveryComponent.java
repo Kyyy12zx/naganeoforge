@@ -3,7 +3,7 @@ package com.leon.saintsdragons.server.entity.component;
 import com.leon.saintsdragons.server.entity.base.DragonEntity;
 import net.minecraft.util.Mth;
 
-
+/** Controls passive health recovery for eligible untamed dragons. */
 public final class DragonRecoveryComponent {
     private static final int RECOVERY_DELAY_AFTER_COMBAT_TICKS = 20 * 12;
     private static final int RECOVERY_INTERVAL_TICKS = 20;
