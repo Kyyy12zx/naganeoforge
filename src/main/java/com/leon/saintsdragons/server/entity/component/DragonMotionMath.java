@@ -3,7 +3,6 @@ package com.leon.saintsdragons.server.entity.component;
 import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
 
-/** Shared horizontal movement math for dragon flight and steering. */
 public final class DragonMotionMath {
     private DragonMotionMath() {
     }

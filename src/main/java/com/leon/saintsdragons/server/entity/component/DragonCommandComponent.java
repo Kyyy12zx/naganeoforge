@@ -4,7 +4,6 @@ import com.leon.saintsdragons.server.entity.base.DragonEntity;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.syncher.EntityDataAccessor;
 
-/** Persists and applies the owner command stored in the dragon's synced data. */
 public final class DragonCommandComponent {
     private final DragonEntity dragon;
     private final EntityDataAccessor<Integer> dataAccessor;

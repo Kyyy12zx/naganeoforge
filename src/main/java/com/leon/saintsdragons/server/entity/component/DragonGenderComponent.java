@@ -7,7 +7,6 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.Tag;
 import net.minecraft.network.syncher.EntityDataAccessor;
 
-/** Owns synchronized dragon gender state and its persistent representation. */
 public final class DragonGenderComponent {
     private final DragonEntity dragon;
     private final EntityDataAccessor<Byte> dataAccessor;

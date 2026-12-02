@@ -5,7 +5,6 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.util.Mth;
 
-/** Tracks synchronized sit animation progress for a dragon. */
 public final class DragonSitComponent {
     private final DragonEntity dragon;
     private final EntityDataAccessor<Float> dataAccessor;
